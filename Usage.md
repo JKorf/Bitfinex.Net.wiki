@@ -47,10 +47,10 @@ var symbolData = await bitfinexClient.SpotApi.ExchangeData.GetSymbolsAsync();
 var tickerData = await bitfinexClient.SpotApi.ExchangeData.GetTickersAsync();
 
 // Getting the order book of a symbol
-var orderBookData = await bitfinexClient.SpotApi.ExchangeData.GetOrderBookAsync("BTC-USDT", Precision.PrecisionLevel0);
+var orderBookData = await bitfinexClient.SpotApi.ExchangeData.GetOrderBookAsync("tBTCUST", Precision.PrecisionLevel0);
 
 // Getting recent trades of a symbol
-var tradeHistoryData = await bitfinexClient.SpotApi.ExchangeData.GetTradeHistoryAsync("BTC-USDT");
+var tradeHistoryData = await bitfinexClient.SpotApi.ExchangeData.GetTradeHistoryAsync("tBTCUST");
 ````
 
 #### Requesting balances

@@ -2,6 +2,16 @@ There are a decent amount of breaking changes when moving from version 4.x.x to 
 Most endpoints are now available under a slightly different name or path, and most data models have remained the same, barring a few renames.
 In this document most changes will be described. If you have any other questions or issues when updating, feel free to open an issue.
 
+### Namespaces
+There are a few namespace changes:  
+|Type|Old|New|
+|----|---|---|
+|Enums|`Bitfinex.Net.Objects`|`Bitfinex.Net.Enums`  |
+|Clients|`Bitfinex.Net`|`Bitfinex.Net.Clients`  |
+|Client interfaces|`Bitfinex.Net.Interfaces`|`Bitfinex.Net.Interfaces.Clients`  |
+|Objects|`Bitfinex.Net.Objects`|`Bitfinex.Net.Objects.Models`  |
+|SymbolOrderBook|`Bitfinex.Net`|`Bitfinex.Net.SymbolOrderBooks`|
+
 ### Client options
 The BaseAddress and rate limiting options are now under the `SpotApiOptions`.  
 *V4*
@@ -62,12 +72,14 @@ var sub = bitfinexSocket.SpotStreams.SubscribeToTickerUpdatesAsync("tBTCUSD", Da
 
 ### Definitions
 Some names have been changed to a common definition. This includes where the name is part of a bigger name  
-`Currency` -> `Asset`, includes `GetCurrenciesAsync` -> `GetAssetsAsync`  
-`TimeFrame` -> `KlineInterval`  
-`Size/Amount` -> `Quantity`, includes `WithdrawMinSize` -> `WithdrawMinQuantity`  
-`Open/High/Low/Close` -> `OpenPrice/HighPrice/LowPrice/ClosePrice`  
-`BestAsk/BestBid` -> `BestAskPrice/BestBidPrice`  
-`GetActiveOrdersAsync` -> `GetOpenOrdersAsync`  
+|Old|New||
+|----|---|---|
+|`Currency`|`Asset`|`GetCurrenciesAsync` -> `GetAssetsAsync`|
+|`TimeFrame`|`KlineInterval`||
+|`Size/Amount`|`Quantity`|`WithdrawMinSize` -> `WithdrawMinQuantity`|
+|`Open/High/Low/Close`|`OpenPrice/HighPrice/LowPrice/ClosePrice` ||
+|`BestAsk/BestBid`|`BestAskPrice/BestBidPrice`||
+|`GetActiveOrdersAsync`|`GetOpenOrdersAsync`||
 
 ### BitfinexSymbolOrderBook
 The constructor for the `BitfinexSymbolOrderBook` no longer requires a precisionLevel and limit parameter. They are still available to set via the `BitfinexOrderBookOptions`. If not set in the options the default values will be `PrecisionLevel0` and `25`.
