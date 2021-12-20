@@ -3,7 +3,7 @@ Most endpoints are now available under a slightly different name or path, and mo
 In this document most changes will be described. If you have any other questions or issues when updating, feel free to open an issue.
 
 ### Client options
-The BaseAddress and rate limiting options are now under the `SpotApiOptions`.
+The BaseAddress and rate limiting options are now under the `SpotApiOptions`.  
 *V4*
 ````C#
 var bitfinexClient = new BitfinexClient(new BitfinexClientOptions
@@ -62,12 +62,12 @@ var sub = bitfinexSocket.SpotStreams.SubscribeToTickerUpdatesAsync("tBTCUSD", Da
 
 ### Definitions
 Some names have been changed to a common definition. This includes where the name is part of a bigger name  
-`Currency` -> `Asset`, includes `GetCurrenciesAsync` -> `GetAssetsAsync`
-`TimeFrame` -> `KlineInterval`
+`Currency` -> `Asset`, includes `GetCurrenciesAsync` -> `GetAssetsAsync`  
+`TimeFrame` -> `KlineInterval`  
 `Size/Amount` -> `Quantity`, includes `WithdrawMinSize` -> `WithdrawMinQuantity`  
 `Open/High/Low/Close` -> `OpenPrice/HighPrice/LowPrice/ClosePrice`  
 `BestAsk/BestBid` -> `BestAskPrice/BestBidPrice`  
-`GetActiveOrdersAsync` -> `GetOpenOrdersAsync`
+`GetActiveOrdersAsync` -> `GetOpenOrdersAsync`  
 
 ### BitfinexSymbolOrderBook
 The constructor for the `BitfinexSymbolOrderBook` no longer requires a precisionLevel and limit parameter. They are still available to set via the `BitfinexOrderBookOptions`. If not set in the options the default values will be `PrecisionLevel0` and `25`.
@@ -86,7 +86,7 @@ var book = new BitfinexSymbolOrderBook("tBTCUST", new BitfinexOrderBookOptions {
 
 ### Changed methods
 The spot PlaceOrderAsync call has had the price and quantity parameter swapped(!) so the parameters are the same as for the PlaceOrderAsync calls in other CryptoExchange.Net implementations:  
-*V3*  
+*V4*  
 ````C#
 Task<WebCallResult<BitfinexWriteResult<BitfinexOrder>>> PlaceOrderAsync(
             string symbol,
@@ -105,7 +105,7 @@ Task<WebCallResult<BitfinexWriteResult<BitfinexOrder>>> PlaceOrderAsync(
             string? affiliateCode = null,
             CancellationToken ct = default);
 ````
-*V4*  
+*V5*  
 ````C#
 Task<WebCallResult<BitfinexWriteResult<BitfinexOrder>>> PlaceOrderAsync(
             string symbol,
