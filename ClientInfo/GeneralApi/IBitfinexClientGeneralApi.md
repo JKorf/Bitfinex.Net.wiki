@@ -1,3 +1,5 @@
+### IBitfinexClientGeneralApi
+`BitfinexClient > GeneralApi `  
 *[generated documentation]*  
 *General API endpoints*
   

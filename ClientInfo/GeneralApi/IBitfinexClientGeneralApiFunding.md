@@ -1,3 +1,5 @@
+### IBitfinexClientGeneralApiFunding
+`BitfinexClient > GeneralApi > Funding`  
 *[generated documentation]*  
 *Bitfinex funding endpoints.*
   
@@ -145,6 +147,30 @@ Task<WebCallResult<IEnumerable<BitfinexFundingCredit>>> GetFundingCreditsHistory
 |`ct`|Cancellation token|
 
 *Get the funding credits history*  
+
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>GetFundingInfoAsync</b>  
+
+[https://docs.bitfinex.com/reference#rest-auth-info-funding](https://docs.bitfinex.com/reference#rest-auth-info-funding)  
+</summary>
+<p>
+
+```C#  
+Task<WebCallResult<BitfinexFundingInfo>> GetFundingInfoAsync(string symbol, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`symbol`|The symbol to get the info for|
+|`ct`|Cancellation token|
+
+*Get funding info for a symbol*  
 
 </p>
 </details>

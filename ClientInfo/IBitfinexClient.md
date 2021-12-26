@@ -1,3 +1,4 @@
+### IBitfinexClient
 *[generated documentation]*  
 *Client for accessing the Bitfinex API.*
   

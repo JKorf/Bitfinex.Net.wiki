@@ -1,3 +1,5 @@
+### IBitfinexSocketClientSpotStreams
+`BitfinexClient > SpotApi > SpotStreams`  
 *[generated documentation]*  
 *Bitfinex spot streams*
   

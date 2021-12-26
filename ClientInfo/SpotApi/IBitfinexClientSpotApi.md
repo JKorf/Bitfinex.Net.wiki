@@ -1,3 +1,5 @@
+### IBitfinexClientSpotApi
+`BitfinexClient > SpotApi `  
 *[generated documentation]*  
 *Spot API endpoints*
   
