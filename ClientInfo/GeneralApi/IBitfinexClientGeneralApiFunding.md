@@ -1,6 +1,5 @@
-### IBitfinexClientGeneralApiFunding
-`BitfinexClient > GeneralApi > Funding`  
 *[generated documentation]*  
+`BitfinexClient > GeneralApi > Funding`  
 *Bitfinex funding endpoints.*
   
 

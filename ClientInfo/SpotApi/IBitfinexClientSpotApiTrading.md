@@ -1,6 +1,5 @@
-### IBitfinexClientSpotApiTrading
-`BitfinexClient > SpotApi > Trading`  
 *[generated documentation]*  
+`BitfinexClient > SpotApi > Trading`  
 *Bitfinex trading endpoints, placing and mananging orders.*
   
 

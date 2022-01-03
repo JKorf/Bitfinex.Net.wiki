@@ -1,8 +1,10 @@
-### IBitfinexClientSpotApi
-`BitfinexClient > SpotApi `  
 *[generated documentation]*  
+`BitfinexClient > SpotApi `  
 *Spot API endpoints*
   
+***
+*Get the ISpotClient for this client. This is a common interface which allows for some basic operations without knowing any details of the exchange.*  
+**ISpotClient ComonSpotClient { get; }**  
 ***
 *Endpoints related to account settings, info or actions*  
 **[IBitfinexClientSpotApiAccount](https://github.com/JKorf/Bitfinex.Net/wiki/IBitfinexClientSpotApiAccount) Account { get; }**  

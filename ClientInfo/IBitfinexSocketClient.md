@@ -1,4 +1,3 @@
-### IBitfinexSocketClient
 *[generated documentation]*  
 *Client for accessing the Bitfinex websocket API*
   

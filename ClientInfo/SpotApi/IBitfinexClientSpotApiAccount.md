@@ -1,6 +1,5 @@
-### IBitfinexClientSpotApiAccount
-`BitfinexClient > SpotApi > Account`  
 *[generated documentation]*  
+`BitfinexClient > SpotApi > Account`  
 *Bitfinex account endpoints. Account endpoints include balance info, withdraw/deposit info and requesting and account settings*
   
 
